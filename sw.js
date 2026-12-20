@@ -1,7 +1,7 @@
 // Offline cache for the HF search app. The version changes whenever a core file changes.
 // The 312 Vol.4 page images live in their own cache (IMG), filled by the page in the background,
 // so an app update does not download them again.
-const CACHE = "hf-app-109868f47c";
+const CACHE = "hf-app-c52a27f085";
 const IMG = "hf-vol4-v1";
 const FILES = ["./", "index.html", "manifest.webmanifest", "icon-180.png", "icon-192.png", "icon-512.png", "lib/pdf.min.js", "lib/pdf.worker.min.js", "vol4/text.json", "cat/crosstex.pdf", "cat/palmero.pdf", "cat/ortho.pdf"];
 self.addEventListener("install", e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting())); });
